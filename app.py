@@ -9,7 +9,7 @@ import streamlit as st
 st.set_page_config(page_title="ราคายางพารา จ.สงขลา", page_icon="🌿", layout="wide")
 
 # === ปุ่มสลับธีม สว่าง / มืด ===
-dark_mode = st.sidebar.toggle("🌙 โหมดมืด (Dark Mode)", value=False)
+dark_mode = st.sidebar.toggle("🌙 โหมดมืด (Dark Mode)", value=True)
 
 if dark_mode:
     bg_color = "#0E1117"
