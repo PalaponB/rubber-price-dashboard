@@ -144,7 +144,8 @@ def show(fig):
 
 
 def fit_predict(y, x_new, method):
-    """y = ราคาเรียงตามวันทำการ, x_new = ลำดับวันที่ต้องการพยากรณ์"""
-    if method == "Naive":
-        return np.full(len(x_new), y[-1])
-      slope, intercept = np.polyfit(np.arange(len(y)), y, 1)
+  """y = ราคาเรียงตามวันทำการ, x_new = ลำดับวันที่ต้องการพยากรณ์"""
+  if method == "Naive":
+    return np.full(len(x_new), y[-1])
+  slope, intercept = np.polyfit(np.arange(len(y)), y, 1)
+  return intercept + slope * np.asarray(x_new)
